@@ -10,7 +10,7 @@ By using the `module.ajaxGet` function from your module you can recieve the same
 Inspect the element and select the Frames tab to see if there is any data you might need.
 The module market.my.resources implement a solution to listen and read the console from websocket.
 
-4. External sites might have what you seek. Example is http://www.leagueofautomatednations.com/ that has data for 
+4. External sites might have what you seek. Example is [www.leagueofautomatednations.com](http://www.leagueofautomatednations.com/) that has data for 
 determine the alliance for players. Use the `module.dispatchEvent({event: 'xhttp', url:'...'}, ...)` function 
 to access external json scripts.
 
